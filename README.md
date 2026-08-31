@@ -15,6 +15,15 @@ El sistema se basa en una arquitectura de microservicios orquestada con Docker C
 - **Grafana:** Plataforma de análisis y visualización para los KPIs de negocio.
 - **FastAPI:** El "cerebro" del sistema. Un orquestador de IA que contiene la lógica de negocio, gestiona los agentes de IA y se comunica con los demás servicios.
 
+## Aplicaciones de escritorio
+
+- **[MECSOL PDF](apps/mac-pdf-editor/)** — App nativa de macOS (SwiftUI + PDFKit) para visualizar y
+  editar PDF: edición de texto existente, cuadros de texto, imágenes, formas, resaltado, redacción,
+  gestión de páginas, OCR y exportación a PDF/PNG/texto.
+  ```bash
+  cd apps/mac-pdf-editor && ./Scripts/build_app.sh && open "build/MECSOL PDF.app"
+  ```
+
 ## Guía de Inicio Rápido
 
 Siga estos pasos para levantar el stack completo en un servidor nuevo.

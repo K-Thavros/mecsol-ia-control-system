@@ -1,0 +1,23 @@
+# Proyecto Xcode opcional (requiere XcodeGen: brew install xcodegen)
+#   cd apps/mac-pdf-editor && xcodegen generate && open MecsolPDF.xcodeproj
+name: MecsolPDF
+options:
+  bundleIdPrefix: mx.mecsol
+  deploymentTarget:
+    macOS: "13.0"
+targets:
+  MecsolPDF:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/MecsolPDF
+    info:
+      path: Resources/Info.plist
+    settings:
+      base:
+        PRODUCT_NAME: MECSOL PDF
+        PRODUCT_BUNDLE_IDENTIFIER: mx.mecsol.pdfeditor
+        MARKETING_VERSION: "1.0"
+        SWIFT_VERSION: "5.9"
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_IDENTITY: "-"
