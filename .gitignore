@@ -19,3 +19,11 @@ __pycache__/
 *.swp
 *.swo
 *~
+
+# macOS / Swift (apps/mac-pdf-editor)
+.build/
+build/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+.DS_Store
